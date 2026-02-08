@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 1 - Carousel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="baitap01.html">Bài 1</a>
+        <a href="baitap02.html">Bài 2</a>
+        <a href="baitap03.html">Bài 3</a>
+    </nav>
+
+    <div class="carousel-container">
+        <div class="carousel-slide" id="slide-container">
+            <img src="images/img1.jpg" alt="Ảnh 1">
+            <img src="images/img2.jpg" alt="Ảnh 2">
+            <img src="images/img3.jpg" alt="Ảnh 3">
+            <img src="images/img4.jpg" alt="Ảnh 4">
+            <img src="images/img5.jpg" alt="Ảnh 5">
+            <img src="images/img6.jpg" alt="Ảnh 6">
+        </div>
+        <button class="btn-carousel prev" onclick="prevSlide()">&#10094;</button>
+        <button class="btn-carousel next" onclick="nextSlide()">&#10095;</button>
+    </div>
+
+    <div class="explanation">
+        <h3>Logic tư duy:</h3>
+        <ul>
+            <li><strong>Xử lý Index:</strong> Sử dụng toán tử điều kiện để kiểm tra nếu <code>index >= slides.length</code> thì gán về 0, nếu <code>index < 0</code> thì gán về slide cuối cùng.</li>
+            <li><strong>Performance:</strong> Sử dụng thuộc tính <code>transform: translateX()</code> giúp việc di chuyển mượt mà vì trình duyệt xử lý trên lớp layer riêng, không bắt toàn bộ trang phải layout lại.</li>
+        </ul>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

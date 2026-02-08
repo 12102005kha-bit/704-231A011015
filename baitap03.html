@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 3 - Guess Number</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="baitap01.html">Bài 1</a>
+        <a href="baitap02.html">Bài 2</a>
+        <a href="baitap03.html">Bài 3</a>
+    </nav>
+
+    <div class="game-container">
+        <h2>Đoán số (1-100)</h2>
+        <input type="number" id="guessInput" placeholder="Nhập số từ 1-100">
+        <button onclick="checkGuess()">Đoán thử</button>
+        <p id="message"></p>
+        <div id="fireworks">🎆✨🎊</div>
+    </div>
+
+    <div class="explanation">
+        <h3>Logic tư duy:</h3>
+        <ul>
+            <li><strong>Ngẫu nhiên:</strong> Sử dụng <code>Math.floor(Math.random() * 100) + 1</code> để đảm bảo số luôn nằm trong đoạn [1, 100].</li>
+            <li><strong>Xử lý lỗi:</strong> Kiểm tra input rỗng hoặc ngoài khoảng quy định trước khi so sánh để tránh các giá trị không hợp lệ.</li>
+        </ul>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

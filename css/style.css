@@ -1,0 +1,41 @@
+/* General Styles */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+body { background: #f4f4f4; padding: 20px; line-height: 1.6; }
+nav { background: #333; padding: 10px; margin-bottom: 20px; border-radius: 5px; }
+nav a { color: white; margin-right: 15px; text-decoration: none; font-weight: bold; }
+
+/* Bài 1: Carousel */
+.carousel-container { position: relative; max-width: 800px; margin: auto; overflow: hidden; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+.carousel-slide { display: flex; transition: transform 0.5s ease-in-out; }
+.carousel-slide img { width: 100%; flex-shrink: 0; height: 400px; object-fit: cover; }
+.btn-carousel { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.5); color: white; border: none; padding: 10px; cursor: pointer; }
+.prev { left: 10px; } .next { right: 10px; }
+
+/* Bài 2: Todo List (Grid) */
+.todo-container { 
+    display: grid; 
+    grid-template-columns: 1fr; 
+    gap: 15px; 
+    max-width: 500px; margin: auto; 
+    background: white; padding: 20px; border-radius: 8px;
+}
+.todo-input-group { display: grid; grid-template-columns: 1fr auto; gap: 10px; }
+.todo-item { 
+    display: grid; 
+    grid-template-columns: 1fr auto auto; 
+    gap: 5px; border-bottom: 1px solid #eee; padding: 10px 0; 
+}
+
+/* Bài 3: Game Guess Number & Fireworks */
+.game-container { text-align: center; background: white; padding: 30px; border-radius: 10px; max-width: 400px; margin: auto; }
+#fireworks { display: none; font-size: 50px; animation: explode 1s infinite; }
+@keyframes explode {
+    0% { transform: scale(1); opacity: 1; }
+    100% { transform: scale(2); opacity: 0; }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .carousel-slide img { height: 250px; }
+    nav a { display: block; margin-bottom: 5px; }
+}

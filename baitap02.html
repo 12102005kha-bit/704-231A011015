@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 2 - Todo List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="baitap01.html">Bài 1</a>
+        <a href="baitap02.html">Bài 2</a>
+        <a href="baitap03.html">Bài 3</a>
+    </nav>
+
+    <div class="todo-container">
+        <h2>Quản lý công việc</h2>
+        <div class="todo-input-group">
+            <input type="text" id="todoInput" placeholder="Nhập công việc mới...">
+            <button onclick="addTodo()">Thêm</button>
+        </div>
+        <div id="todoList"></div>
+    </div>
+
+    <div class="explanation">
+        <h3>Logic tư duy:</h3>
+        <ul>
+            <li><strong>Mảng State:</strong> Lưu dữ liệu vào mảng <code>todos</code>. Mỗi khi mảng thay đổi, hàm render sẽ chạy lại để cập nhật giao diện đồng nhất với dữ liệu.</li>
+            <li><strong>LocalStorage:</strong> Dùng <code>JSON.stringify</code> để lưu mảng vào bộ nhớ trình duyệt, giúp dữ liệu không bị mất khi F5 trang.</li>
+        </ul>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
